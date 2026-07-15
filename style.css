@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(224, 123, 140);
+}
+
+.img{
+    background-radius:50px;
+}
+
+#id{
+    text-align:center;
+    text-transform:uppercase;
+}
